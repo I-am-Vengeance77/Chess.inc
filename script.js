@@ -30,7 +30,7 @@ function initial_setup() {
         let wpawn = document.createElement("img");
         let bpawn = document.createElement("img");
 
-        wpawn.src = "images/wp.png"; bpawn.src = "images/bp.png"
+        wpawn.src = "indexed_img/wp.png"; bpawn.src = "indexed_img/bp.png"
         wpawn.classList.add("piece"); bpawn.classList.add("piece");
         wpawn.setAttribute("id", "p6" + (i)); bpawn.setAttribute("id", "p1" + (i));
 
