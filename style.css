@@ -1,0 +1,116 @@
+
+:root{
+    --boardHeight : calc(100vh*0.85);
+    /* --boardwidht  : ; */
+    --sqaureheight: 800px;
+    --squarewidth : 122px;
+
+    /* theme */
+    --bgcol : #2E2C29; 
+    --squarecol: #81B64C ; 
+    /* --squarecol: red;  */
+    --white : #FFFFFF;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bgcol)
+}
+.stats img{
+    height: 150px;
+    width: 150px;
+    position: relative;
+    border: 5px solid rgba(128, 128, 128, 0.726)
+}
+
+
+.board{
+    height: var(--boardHeight);
+    width: var(--boardHeight);
+    background-color: red;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+    /* right: 150px; */
+
+    /* transform: rotateZ(180deg); */
+   
+} 
+
+.rows{
+    height: calc(var(--boardHeight)/8);
+    width: var(--boardHeight);
+    color: red;
+    display: flex;
+}
+
+.square{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: calc(var(--boardHeight)/8);
+    position: relative;
+}
+
+.odd{
+    background-color: var(--white);
+}
+
+.even{
+    background-color:  #81B64C ;
+    /* background-color:  #043f09; */
+    background-color: rgb(70, 147, 167);
+    background-color: var(--squarecol);
+}
+
+.opp_img{
+    top: -300px;
+    left: -300px;
+}
+
+.player_img{
+    top: 300px;
+    left: -450px;
+}
+
+.piece{
+    height: 95%;
+    width: 95%;
+}
+
+.circle{
+    height: 60%;
+    width: 60%;
+    border-radius: 50%;
+    background-color: rgba(68, 66, 66, 0.377);
+    z-index: 1;
+    position: absolute;
+}
+
+/* Media queries */
+
+@media (max-width : 767px){
+    :root{
+        --boardHeight : 100vw;
+    }
+}
+
+@media (min-width : 767px) and (max-width : 1050px){
+    :root{
+        --boardHeight : 90vw;
+    }
+}
+
+
